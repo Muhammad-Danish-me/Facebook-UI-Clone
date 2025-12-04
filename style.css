@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #050505;
+}
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 5px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+header .logo {
+  align-items: center;
+  display: flex;
+  gap: 5px;
+}
+header .logo i {
+  cursor: pointer;
+  font-size: 2.4em;
+}
+header .logo .mobile {
+  display: none;
+}
+header .logo input {
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background-color: #f0f2f5;
+  padding: 14px;
+}
+header .top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+header .top-bar .bar-items {
+  padding: 20px 30px;
+  font-size: 1.3em;
+}
+header .top-bar .bar-items:hover {
+  background-color: #f0f2f5;
+  cursor: pointer;
+}
+header .home {
+  border-bottom: 4px solid #1877f2;
+}
+.account img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+header .right-options {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 10px;
+  gap: 10px;
+}
+header .right-options .right-option-items {
+  padding: 10px 10px;
+  position: relative;
+  cursor: pointer;
+}
+header .right-options .circle {
+  background-color: #e2e5e9;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 1.2em;
+}
+header .right-options .account i {
+  position: absolute;
+  right: 10px;
+  top: 28px;
+  color: black;
+}
+header .right-options .circle:hover {
+  background-color: #f2f4f7;
+}
+.bell .notification {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 5px;
+}

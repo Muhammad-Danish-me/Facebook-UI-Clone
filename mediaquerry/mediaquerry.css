@@ -1,0 +1,17 @@
+@media only screen and (max-width: 1260px) {
+  header .logo .desktop {
+    display: none;
+  }
+  header .logo .mobile {
+    display: inline-block;
+    font-size: 1.3em;
+    border-radius: 25px;
+    padding: 10px;
+    background-color: #f0f2f5;
+  }
+}
+@media only screen and (max-width: 800px) {
+  header .top-bar {
+    display: none;
+  }
+}
