@@ -1,17 +1,94 @@
+/* Responsive */
 @media only screen and (max-width: 1260px) {
   header .logo .desktop {
     display: none;
   }
+
   header .logo .mobile {
     display: inline-block;
     font-size: 1.3em;
-    border-radius: 25px;
+    border-radius: 50%;
     padding: 10px;
     background-color: #f0f2f5;
   }
 }
-@media only screen and (max-width: 800px) {
+
+@media only screen and (max-width: 1100px) {
+  .main .rightbar {
+    display: none;
+  }
+
+  .main .feed {
+    max-width: 100%;
+  }
   header .top-bar {
     display: none;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .main .sidebar {
+    display: none;
+  }
+
+  .main {
+    justify-content: center;
+  }
+
+  .main .feed {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  header .right-options .circle {
+    padding: 8px;
+    font-size: 1em;
+  }
+
+  header .logo i {
+    font-size: 2em;
+  }
+  /* .feed .upload-section .mobile-v{
+    display: none !important;
+  } */
+}
+@media only screen and (max-width: 440px) {
+  .feed .upload-section .mobile-v {
+    display: none !important;
+  }
+}
+
+/* Story Section */
+
+@media (max-width: 900px) {
+  .stories {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .story {
+    width: 100px;
+    height: 175px;
+  }
+}
+
+@media (max-width: 600px) {
+  .story {
+    width: 90px;
+    height: 160px;
+  }
+}
+@media (max-width: 835px) {
+  .story-section .story-four {
+    display: none;
+  }
+}
+@media (max-width: 410px) {
+  .story-section .story-three {
+    display: none;
+  }
+  .story {
+    width: 30%;
   }
 }
