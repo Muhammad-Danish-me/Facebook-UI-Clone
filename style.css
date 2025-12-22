@@ -321,6 +321,43 @@ header .right-options .account i {
   height: 36px;
   border-radius: 50%;
 }
+.group-chats {
+  margin-top: 10px;
+}
+
+.group-title {
+  font-size: 14px;
+  color: #65686c;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.group-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.group-item:hover {
+  background: #e4e6eb;
+}
+
+.group-plus {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e4e6eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #050505;
+}
+
 /* Rightbar End */
 
 /* Story Section Start */
