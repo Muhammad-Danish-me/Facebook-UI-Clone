@@ -323,6 +323,7 @@ header .right-options .account i {
 }
 .group-chats {
   margin-top: 10px;
+  padding: 6px;
 }
 
 .group-title {
@@ -380,7 +381,6 @@ header .right-options .account i {
   height: 180px;
   border-radius: 12px;
   position: relative;
-  overflow: hidden;
   cursor: pointer;
   background: #e4e6eb;
 }
@@ -424,6 +424,7 @@ header .right-options .account i {
 
 .create-story {
   background: #f0f2f5;
+  width: 93px;
 }
 
 .create-story > img {
